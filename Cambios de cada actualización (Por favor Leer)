@@ -1,0 +1,9 @@
+Versión 1.0:
+
+#MEJORAS:
+1. boton de actualizar extensión en el apartado de config, por si se queda pegada no tener que eliminarla y agregarla otra vez.
+2. Boton de alternar los titulos entre minuscula y mayuscula.
+3. Boton para mirar actualizaciones de la extensión (Automaticamente cada 8 horas revisa si hay nuevas actualizaciones, de ser asi notificara al usuario y este tendra que actualizar a la nueva versión (indicaciones en config)
+
+#FIXES:
+1. Se soluciono el error del cache en la extensión, este ahora cada vez que termina un producto en la cantidad de publicaciones indicada, se elimina el cache de las imagenes para no llenar la memoria interna de Google, evitando problemas al continuar con el siguiente producto.
